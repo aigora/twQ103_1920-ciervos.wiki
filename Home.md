@@ -6,10 +6,10 @@ Cuando el posible comprador este dentro de la aplicación podrá consultar de un
 Finalmente, el usuario tiene una opción para salir de la aplicación una vez que ha terminado todas las gestiones.
 
 Cuando inicias el programa se presenta un menú principal con 4 opciones:  
-  0-Altas (Solo Administradores)
-  1-Altas de nuevos usuarios
+  0-Altas (Solo Administradores).
+  1-Altas de nuevos usuarios.
   2-Iniciar sesión.
-  3-Salir
+  3-Salir.
 
 Al elegir la opción 0 te pide una contraseña de administrador y una vez que la contraseña sea correcta, comienza inserción de nuevos vehículos al stock para ello hay que introducir tres campos: estado del vehículo, marca, matricula.
 En la opción 1 da la posibilidad de que es usuario pueda registrarse en la aplicación condición indispensable para poder consultar el stock de vehículos.
