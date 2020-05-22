@@ -12,11 +12,15 @@ Cuando inicias el programa se presenta un menú principal con 4 opciones:
   3-Salir.
 
 Al elegir la opción 0 te pide una contraseña de administrador y una vez que la contraseña sea correcta, comienza inserción de nuevos vehículos al stock para ello hay que introducir tres campos: estado del vehículo, marca, matricula.
+
 En la opción 1 da la posibilidad de que es usuario pueda registrarse en la aplicación condición indispensable para poder consultar el stock de vehículos.
+
 En la opción 2 todos los usuarios registrados pueden identificarse con usuario y contraseña para poder entrar a la aplicación a través de un menú en el que podrá consultar de una sola vez todos los vehículos expuestos o filtrar por marca y una vez terminado la consulta poder salir.
+
 En la opción 3 es la puerta de salida de la aplicación.
 
 En el fichero registro3.txt se almacenan los datos de registro de los usuarios que van a hacer uso de esta aplicación (usuario y contraseña).
+
 En el fichero stock3.txt se almacenan los datos del stock de vehículos, por cada vehículo tres datos (estado, marca y matricula).
 
 
